@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Nuevo color rosa suave basado en tu logo */
+  --color-primary: #d59cb4; 
+  --color-primary-dark: #b87a94; /* Un tono un poco más oscuro para hovers */
+  --color-background-light: #fdfafb; /* Un fondo un poquito más cálido */
+  --color-background-dark: #221019;
+  --font-display: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-display);
+}
